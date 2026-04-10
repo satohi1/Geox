@@ -1,0 +1,2019 @@
+/* themes.css - Улучшенная система тем */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --header-color: #000000;
+  --card-bg: #ffffff;
+  --border-color: #e1e8ed;
+  --nav-bg: #0f172a;
+  --nav-text: #ffffff;
+  --footer-bg: #0f172a;
+  --footer-text: #cbd5e1;
+  --section-bg: transparent;
+}
+
+[data-theme="dark"] {
+  --bg-color: #0f172a;
+  --text-color: #ffffff;
+  --header-color: #ffffff;
+  --card-bg: #1e293b;
+  --border-color: #334155;
+  --nav-bg: #1e293b;
+  --nav-text: #ffffff;
+  --footer-bg: #1e293b;
+  --footer-text: #cbd5e1;
+  --section-bg: transparent;
+}
+
+/* Основные стили для темы */
+body {
+  background-color: var(--bg-color) !important;
+  background-image: none !important;
+  color: var(--text-color) !important;
+  transition: all 0.3s ease;
+}
+
+/* Заголовки всех уровней */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--header-color) !important;
+  transition: color 0.3s ease;
+}
+
+/* Заголовки секций */
+.section-title {
+  color: var(--header-color) !important;
+}
+
+/* Заголовки категорий */
+#motocross .section-title,
+#ufc .section-title,
+#home .section-title {
+  color: var(--header-color) !important;
+}
+
+/* Специально для заголовков категорий */
+h2.section-title {
+  color: var(--header-color) !important;
+}
+
+/* Заголовки в секциях товаров */
+.page-section h2,
+.page-section .section-title {
+  color: var(--header-color) !important;
+}
+
+.bot-message, .ai-response {
+  color: var(--text-color) !important;
+}
+
+/* Логотип с градиентом */
+.logo-text {
+  background: var(--gradient) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+/* Исправление цветов заголовков слайдов */
+.slide-content h1 {
+  color: white !important;
+}
+
+/* Слайды с темной темой */
+[data-theme="dark"] .slide {
+  background-color: #0f172a !important;
+}
+
+[data-theme="dark"] .slide-content h1 {
+  color: white !important;
+}
+
+[data-theme="dark"] .slide-content p {
+  color: white !important;
+}
+
+/* Фиксируем белый цвет текста на всех слайдах */
+.slide-content,
+.slide-content h1,
+.slide-content p,
+.product-card-slide .text-content,
+.product-card-slide .text-content h1,
+.product-card-slide .text-content p,
+.product-card-slide .features-content,
+.product-card-slide .features-content h3,
+.product-card-slide .features-content li {
+  color: white !important;
+}
+
+.product-card-slide .features-content h3 {
+  color: #fbbf24 !important;
+}
+
+/* Навигация */
+nav {
+  background-color: var(--nav-bg) !important;
+}
+
+.nav-menu a {
+  color: var(--nav-text) !important;
+}
+
+/* Карточки */
+.product-card,
+.advantage-card,
+.brand-card,
+.modal-content {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+}
+
+/* Подвал */
+footer {
+  background-color: var(--footer-bg) !important;
+  color: var(--footer-text) !important;
+}
+
+footer h3 {
+  color: var(--nav-text) !important;
+}
+
+footer a {
+  color: var(--footer-text) !important;
+}
+
+footer a:hover {
+  color: var(--nav-text) !important;
+}
+
+/* Секции */
+.section,
+.page-section {
+  background-color: var(--section-bg) !important;
+}
+
+/* Текст в карточках товаров */
+.product-title,
+.product-brand,
+.product-color,
+.product-category {
+  color: var(--text-color) !important;
+}
+
+/* Цены */
+.current-price {
+  color: #ff3e6c !important;
+}
+
+.old-price {
+  color: var(--text-color) !important;
+  opacity: 0.7;
+}
+
+/* AI помощник */
+.bot-message, 
+.ai-response,
+.ai-message {
+  color: var(--text-color) !important;
+}
+
+/* Поиск */
+.search-bar input {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+.search-bar input::placeholder {
+  color: var(--text-color) !important;
+  opacity: 0.6;
+}
+
+/* Модальные окна */
+.modal-body {
+  color: var(--text-color) !important;
+}
+
+.modal-body h3 {
+  color: var(--header-color) !important;
+}
+
+/* Профиль */
+.profile-info h3 {
+  color: var(--header-color) !important;
+}
+
+.profile-info p {
+  color: var(--text-color) !important;
+}
+
+/* Статистика */
+.stat-number {
+  color: #ff3e6c !important;
+}
+
+.stat-label {
+  color: var(--text-color) !important;
+}
+
+/* Пустые состояния */
+.empty-state h3 {
+  color: var(--header-color) !important;
+}
+
+.empty-state p {
+  color: var(--text-color) !important;
+}
+
+.empty-state i {
+  color: var(--text-color) !important;
+  opacity: 0.7;
+}
+
+/* Корзина и избранное */
+#cart .section-title,
+#favorites .section-title,
+#profile .section-title {
+  color: var(--header-color) !important;
+}
+
+/* Корзина - все элементы */
+#cart-container,
+#cart-container *,
+#cart-container .product-card,
+#cart-container .product-info,
+#cart-container .product-title,
+#cart-container .product-brand,
+#cart-container .product-color,
+#cart-container .product-price,
+#cart-container .product-actions {
+  color: var(--text-color) !important;
+}
+
+
+#cart-container .product-card {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 15px !important;
+}
+
+#cart-container .product-title {
+  color: var(--header-color) !important;
+}
+
+#cart-container .current-price {
+  color: #ff3e6c !important;
+}
+
+/* Профиль - все элементы */
+.profile-info h3,
+.profile-info p,
+.profile-stats .stat-number,
+.profile-stats .stat-label,
+.profile-orders h3,
+.profile-orders p {
+  color: var(--text-color) !important;
+}
+
+.profile-stats .stat-number {
+  color: #ff3e6c !important;
+}
+
+/* Профиль - заголовок и информация пользователя */
+.profile-header {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 15px !important;
+  padding: 30px !important;
+  margin-bottom: 30px !important;
+}
+
+.profile-avatar {
+  background: var(--gradient) !important;
+  color: white !important;
+  width: 80px !important;
+  height: 80px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 32px !important;
+  font-weight: bold !important;
+  margin-bottom: 20px !important;
+}
+
+.profile-info h3 {
+  color: var(--header-color) !important;
+  font-size: 24px !important;
+  margin-bottom: 10px !important;
+  font-weight: 600 !important;
+}
+
+.profile-info p {
+  color: var(--text-color) !important;
+  font-size: 16px !important;
+  opacity: 0.8 !important;
+}
+
+/* Статистика профиля */
+.profile-stats {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+  gap: 20px !important;
+  margin-bottom: 30px !important;
+}
+
+.stat-card {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 15px !important;
+  padding: 25px !important;
+  text-align: center !important;
+  transition: transform 0.3s ease !important;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.stat-number {
+  color: #ff3e6c !important;
+  font-size: 32px !important;
+  font-weight: bold !important;
+  margin-bottom: 10px !important;
+}
+
+.stat-label {
+  color: var(--text-color) !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  opacity: 0.8 !important;
+}
+
+/* Вкладки профиля */
+.profile-tabs {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 15px !important;
+  overflow: hidden !important;
+}
+
+.tabs-header {
+  display: flex !important;
+  background-color: var(--border-color) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.tab-btn {
+  flex: 1 !important;
+  padding: 15px 20px !important;
+  background: none !important;
+  border: none !important;
+  color: var(--text-color) !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  border-bottom: 3px solid transparent !important;
+}
+
+.tab-btn:hover {
+  background-color: var(--border-color) !important;
+  color: var(--header-color) !important;
+}
+
+.tab-btn.active {
+  color: #ff3e6c !important;
+  border-bottom-color: #ff3e6c !important;
+  background-color: var(--card-bg) !important;
+}
+
+.tab-content {
+  display: none !important;
+  padding: 30px !important;
+  color: var(--text-color) !important;
+}
+
+.tab-content.active {
+  display: block !important;
+}
+
+.tab-content p {
+  color: var(--text-color) !important;
+  text-align: center !important;
+  font-size: 16px !important;
+  opacity: 0.7 !important;
+}
+
+/* Пустое состояние профиля */
+.empty-state {
+  text-align: center !important;
+  padding: 60px 30px !important;
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 15px !important;
+}
+
+.empty-state i {
+  font-size: 64px !important;
+  color: var(--text-color) !important;
+  opacity: 0.5 !important;
+  margin-bottom: 20px !important;
+}
+
+.empty-state h3 {
+  color: var(--header-color) !important;
+  font-size: 24px !important;
+  margin-bottom: 15px !important;
+  font-weight: 600 !important;
+}
+
+.empty-state p {
+  color: var(--text-color) !important;
+  font-size: 16px !important;
+  opacity: 0.7 !important;
+  margin-bottom: 30px !important;
+}
+
+.empty-state .btn {
+  background: var(--gradient) !important;
+  color: white !important;
+  border: none !important;
+  padding: 12px 30px !important;
+  border-radius: 25px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+}
+
+.empty-state .btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(255, 62, 108, 0.4) !important;
+}
+
+/* Карточка товара - все элементы */
+.product-page h1,
+.product-page h2,
+.product-page h3,
+.product-page p,
+.product-page .product-title,
+.product-page .product-brand,
+.product-page .product-price,
+.product-page .product-description,
+.product-page .product-features,
+.product-page .product-specs,
+.product-page .reviews-section h3,
+.product-page .reviews-section p,
+.product-page .reviews-section .review-item,
+.product-page .reviews-section .review-text,
+.product-page .reviews-section .review-author {
+  color: var(--text-color) !important;
+}
+
+.product-page h1,
+.product-page h2,
+.product-page h3 {
+  color: var(--header-color) !important;
+}
+
+/* Модальные окна товаров */
+.product-modal .modal-content,
+.product-modal .modal-body,
+.product-modal .modal-body h3,
+.product-modal .modal-body p,
+.product-modal .modal-body li {
+  color: var(--text-color) !important;
+  background-color: var(--card-bg) !important;
+}
+
+.product-modal .modal-body h3 {
+  color: var(--header-color) !important;
+}
+
+/* Таблицы характеристик */
+.product-specs table,
+.product-specs th,
+.product-specs td {
+  color: var(--text-color) !important;
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Отзывы */
+.review-item {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+}
+
+.review-item h4 {
+  color: var(--header-color) !important;
+}
+
+/* Формы */
+.form-group label,
+.form-group input,
+.form-group textarea,
+.form-group select {
+  color: var(--text-color) !important;
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Кнопки */
+.btn {
+  color: white !important;
+}
+
+.btn-outline {
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Счетчики */
+.counter {
+  background-color: #ff3e6c !important;
+  color: white !important;
+}
+
+/* Корзина - итоговая сумма - универсальные селекторы */
+#cart-container > div:last-child,
+#cart-container div[style*="grid-column"],
+#cart-container div[style*="text-align: center"],
+#cart-container div[style*="padding: 30px"],
+.cart-total,
+.cart-summary,
+.total-element {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 16px !important;
+  box-shadow: var(--shadow) !important;
+}
+
+/* Заголовки итоговой суммы */
+#cart-container > div:last-child h3,
+#cart-container div[style*="grid-column"] h3,
+#cart-container div[style*="text-align: center"] h3,
+#cart-container div[style*="padding: 30px"] h3,
+.cart-total h3,
+.cart-summary h3,
+.total-element h3 {
+  color: var(--header-color) !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  margin-bottom: 15px !important;
+}
+
+/* Цена итоговой суммы */
+#cart-container > div:last-child .current-price,
+#cart-container div[style*="grid-column"] .current-price,
+#cart-container div[style*="text-align: center"] .current-price,
+#cart-container div[style*="padding: 30px"] .current-price,
+.cart-total .current-price,
+.cart-summary .current-price,
+.total-element .current-price {
+  color: #ff3e6c !important;
+  font-size: 28px !important;
+  font-weight: 700 !important;
+}
+
+/* Кнопка оформления заказа в корзине */
+#cart-container > div:last-child .btn,
+#cart-container div[style*="grid-column"] .btn,
+#cart-container div[style*="text-align: center"] .btn,
+#cart-container div[style*="padding: 30px"] .btn,
+.cart-total .btn,
+.cart-summary .btn,
+.total-element .btn {
+  background: var(--gradient) !important;
+  color: white !important;
+  border: none !important;
+  padding: 15px 30px !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  border-radius: 25px !important;
+  transition: all 0.3s ease !important;
+}
+
+#cart-container > div:last-child .btn:hover,
+#cart-container div[style*="grid-column"] .btn:hover,
+#cart-container div[style*="text-align: center"] .btn:hover,
+#cart-container div[style*="padding: 30px"] .btn:hover,
+.cart-total .btn:hover,
+.cart-summary .btn:hover,
+.total-element .btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(255, 62, 108, 0.4) !important;
+}
+
+/* Пустые состояния */
+.empty-state {
+  color: var(--text-color) !important;
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 15px !important;
+  padding: 60px 30px !important;
+  text-align: center !important;
+}
+
+.empty-state i {
+  font-size: 64px !important;
+  color: var(--text-color) !important;
+  opacity: 0.5 !important;
+  margin-bottom: 20px !important;
+}
+
+.empty-state h3 {
+  color: var(--header-color) !important;
+  font-size: 24px !important;
+  margin-bottom: 15px !important;
+  font-weight: 600 !important;
+}
+
+.empty-state p {
+  color: var(--text-color) !important;
+  font-size: 16px !important;
+  opacity: 0.7 !important;
+  margin-bottom: 30px !important;
+}
+
+.empty-state h3 {
+  color: var(--header-color) !important;
+}
+
+.empty-state i {
+  color: var(--text-color) !important;
+  opacity: 0.7;
+}
+
+/* Дополнительные элементы из фото */
+/* Навигационные вкладки товара */
+.product-tabs {
+  color: var(--text-color) !important;
+}
+
+.product-tabs .tab {
+  color: var(--text-color) !important;
+}
+
+.product-tabs .tab.active {
+  color: #ff3e6c !important;
+  border-bottom-color: #ff3e6c !important;
+}
+
+/* Информация о товаре */
+.product-info h1,
+.product-info h2,
+.product-info h3 {
+  color: var(--header-color) !important;
+}
+
+.product-info p,
+.product-info span {
+  color: var(--text-color) !important;
+}
+
+/* Цены товара */
+.product-price .current-price {
+  color: #ff3e6c !important;
+}
+
+.product-price .old-price {
+  color: var(--text-color) !important;
+  opacity: 0.7;
+}
+
+.product-price .discount {
+  color: white !important;
+  background-color: #ff3e6c !important;
+}
+
+/* Характеристики товара */
+.product-specs h3,
+.product-specs h4 {
+  color: var(--header-color) !important;
+}
+
+.product-specs .spec-item,
+.product-specs .spec-label,
+.product-specs .spec-value {
+  color: var(--text-color) !important;
+}
+
+.product-specs .spec-label {
+  font-weight: 600;
+}
+
+.product-specs .spec-value {
+  color: var(--text-color) !important;
+}
+
+/* Специально для характеристик в карточке товара */
+.product-specs,
+.product-specs *,
+.product-specs div,
+.product-specs span,
+.product-specs p,
+.product-specs li,
+.product-specs td,
+.product-specs th {
+  color: var(--text-color) !important;
+}
+
+.product-specs h3,
+.product-specs h4,
+.product-specs h5 {
+  color: var(--header-color) !important;
+}
+
+/* Принудительное переопределение для характеристик */
+.product-specs * {
+  color: var(--text-color) !important;
+}
+
+.product-specs h1,
+.product-specs h2,
+.product-specs h3,
+.product-specs h4,
+.product-specs h5,
+.product-specs h6 {
+  color: var(--header-color) !important;
+}
+
+/* Характеристики в таблице */
+.specs-table th,
+.specs-table td {
+  color: var(--text-color) !important;
+}
+
+.specs-table th {
+  color: var(--header-color) !important;
+  font-weight: 600;
+}
+
+/* Специальные селекторы для характеристик */
+.product-details .spec-item,
+.product-info .spec-item,
+.specifications .spec-item,
+.characteristics .spec-item {
+  color: var(--text-color) !important;
+}
+
+.product-details .spec-label,
+.product-info .spec-label,
+.specifications .spec-label,
+.characteristics .spec-label {
+  color: var(--text-color) !important;
+  font-weight: 600;
+}
+
+.product-details .spec-value,
+.product-info .spec-value,
+.specifications .spec-value,
+.characteristics .spec-value {
+  color: var(--text-color) !important;
+}
+
+/* Поля товара: Цвет, Размер, Наличие */
+.product-color,
+.product-size,
+.product-stock,
+.product-quantity,
+.product-availability,
+.product-info .product-color,
+.product-info .product-size,
+.product-info .product-stock,
+.product-info .product-quantity,
+.product-info .product-availability,
+.product-details .product-color,
+.product-details .product-size,
+.product-details .product-stock,
+.product-details .product-quantity,
+.product-details .product-availability {
+  color: var(--text-color) !important;
+}
+
+/* Специально для полей с двоеточием */
+.product-info div:contains("Цвет:"),
+.product-info div:contains("Размер:"),
+.product-info div:contains("Наличие:"),
+.product-info div:contains("Количество:"),
+.product-details div:contains("Цвет:"),
+.product-details div:contains("Размер:"),
+.product-details div:contains("Наличие:"),
+.product-details div:contains("Количество:") {
+  color: var(--text-color) !important;
+}
+
+/* Универсальные селекторы для всех полей товара */
+.product-info *,
+.product-details *,
+.product-specs *,
+.specifications *,
+.characteristics * {
+  color: var(--text-color) !important;
+}
+
+.product-info h1,
+.product-info h2,
+.product-info h3,
+.product-info h4,
+.product-info h5,
+.product-info h6,
+.product-details h1,
+.product-details h2,
+.product-details h3,
+.product-details h4,
+.product-details h5,
+.product-details h6,
+.product-specs h1,
+.product-specs h2,
+.product-specs h3,
+.product-specs h4,
+.product-specs h5,
+.product-specs h6,
+.specifications h1,
+.specifications h2,
+.specifications h3,
+.specifications h4,
+.specifications h5,
+.specifications h6,
+.characteristics h1,
+.characteristics h2,
+.characteristics h3,
+.characteristics h4,
+.characteristics h5,
+.characteristics h6 {
+  color: var(--header-color) !important;
+}
+
+/* Таблицы характеристик */
+.specs-table {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+.specs-table th,
+.specs-table td {
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+.specs-table th {
+  background-color: var(--card-bg) !important;
+  color: var(--header-color) !important;
+}
+
+/* Цветовые опции */
+.color-options {
+  color: var(--text-color) !important;
+}
+
+.color-option {
+  border-color: var(--border-color) !important;
+}
+
+.color-option.selected {
+  border-color: #ff3e6c !important;
+}
+
+/* Размеры */
+.size-options {
+  color: var(--text-color) !important;
+}
+
+.size-option {
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+.size-option.selected {
+  background-color: #ff3e6c !important;
+  color: white !important;
+}
+
+/* Кнопки действий */
+.product-actions .btn {
+  color: white !important;
+  background-color: #ff3e6c !important;
+  border: none !important;
+  font-weight: 600 !important;
+}
+
+.product-actions .btn-outline {
+  color: white !important;
+  background-color: #ff3e6c !important;
+  border: 2px solid #ff3e6c !important;
+  font-weight: 600 !important;
+}
+
+.product-actions .btn-outline:hover {
+  background-color: #e91e63 !important;
+  border-color: #e91e63 !important;
+}
+
+/* Кнопка "В корзину" в карточке товара - всегда белый текст */
+.product-page .btn-primary,
+.product-page .add-to-cart-btn,
+.product-page .product-actions .btn-primary,
+.product-page .product-actions .btn[data-action="add-to-cart"],
+.product-page .product-actions button[data-action="add-to-cart"],
+.product-page .product-actions .btn:not(.btn-outline) {
+  color: white !important;
+  background-color: #ff3e6c !important;
+  border: 2px solid #ff3e6c !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+}
+
+/* Темная тема - добавить границу для видимости */
+[data-theme="dark"] .product-page .btn-primary,
+[data-theme="dark"] .product-page .add-to-cart-btn,
+[data-theme="dark"] .product-page .product-actions .btn-primary,
+[data-theme="dark"] .product-page .product-actions .btn[data-action="add-to-cart"],
+[data-theme="dark"] .product-page .product-actions button[data-action="add-to-cart"],
+[data-theme="dark"] .product-page .product-actions .btn:not(.btn-outline) {
+  color: white !important;
+  background-color: #ff3e6c !important;
+  border: 2px solid #ffffff !important;
+  box-shadow: 0 0 0 1px #ffffff !important;
+  font-weight: 600 !important;
+}
+
+/* Светлая тема - белый текст на розовом фоне */
+:root .product-page .btn-primary,
+:root .product-page .add-to-cart-btn,
+:root .product-page .product-actions .btn-primary,
+:root .product-page .product-actions .btn[data-action="add-to-cart"],
+:root .product-page .product-actions button[data-action="add-to-cart"],
+:root .product-page .product-actions .btn:not(.btn-outline) {
+  color: white !important;
+  background-color: #ff3e6c !important;
+  border: 2px solid #ff3e6c !important;
+  font-weight: 600 !important;
+}
+
+/* Hover эффекты для кнопки "В корзину" */
+.product-page .btn-primary:hover,
+.product-page .add-to-cart-btn:hover,
+.product-page .product-actions .btn-primary:hover,
+.product-page .product-actions .btn[data-action="add-to-cart"]:hover,
+.product-page .product-actions button[data-action="add-to-cart"]:hover,
+.product-page .product-actions .btn:not(.btn-outline):hover {
+  color: white !important;
+  background-color: #e91e63 !important;
+  border-color: #e91e63 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 15px rgba(255, 62, 108, 0.4) !important;
+}
+
+/* Темная тема - hover с белой границей */
+[data-theme="dark"] .product-page .btn-primary:hover,
+[data-theme="dark"] .product-page .add-to-cart-btn:hover,
+[data-theme="dark"] .product-page .product-actions .btn-primary:hover,
+[data-theme="dark"] .product-page .product-actions .btn[data-action="add-to-cart"]:hover,
+[data-theme="dark"] .product-page .product-actions button[data-action="add-to-cart"]:hover,
+[data-theme="dark"] .product-page .product-actions .btn:not(.btn-outline):hover {
+  color: white !important;
+  background-color: #e91e63 !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 0 0 1px #ffffff, 0 4px 15px rgba(255, 62, 108, 0.4) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Кнопки в карточках товаров */
+.product-card .btn {
+  color: white !important;
+  background-color: #ff3e6c !important;
+  border: none !important;
+  font-weight: 600 !important;
+  text-shadow: none !important;
+}
+
+.product-card .btn-outline {
+  color: white !important;
+  background-color: #ff3e6c !important;
+  border: 2px solid #ff3e6c !important;
+  font-weight: 600 !important;
+}
+
+.product-card .btn-outline:hover {
+  background-color: #e91e63 !important;
+  border-color: #e91e63 !important;
+}
+
+/* Иконка избранного - адаптивная для тем */
+.favorite-btn,
+.favorites-btn,
+.btn-icon[data-action="favorite"],
+.product-card .btn-icon,
+.product-card [data-action="favorite"],
+.products-grid .btn-icon,
+.products-grid [data-action="favorite"] {
+  background-color: var(--card-bg) !important;
+  border: 2px solid #ff3e6c !important;
+  color: #ff3e6c !important;
+  border-radius: 50% !important;
+  width: 40px !important;
+  height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.favorite-btn:hover,
+.favorites-btn:hover,
+.btn-icon[data-action="favorite"]:hover,
+.product-card .btn-icon:hover,
+.product-card [data-action="favorite"]:hover,
+.products-grid .btn-icon:hover,
+.products-grid [data-action="favorite"]:hover {
+  background-color: #ff3e6c !important;
+  color: white !important;
+  transform: scale(1.1) !important;
+  box-shadow: 0 4px 12px rgba(255, 62, 108, 0.3) !important;
+}
+
+.favorite-btn.active,
+.favorites-btn.active,
+.btn-icon[data-action="favorite"].active,
+.product-card .btn-icon.active,
+.product-card [data-action="favorite"].active,
+.products-grid .btn-icon.active,
+.products-grid [data-action="favorite"].active {
+  background-color: #ff3e6c !important;
+  color: white !important;
+  border-color: #ff3e6c !important;
+  box-shadow: 0 4px 12px rgba(255, 62, 108, 0.4) !important;
+}
+
+.favorite-btn i,
+.favorites-btn i,
+.btn-icon[data-action="favorite"] i,
+.product-card .btn-icon i,
+.product-card [data-action="favorite"] i,
+.products-grid .btn-icon i,
+.products-grid [data-action="favorite"] i {
+  font-size: 16px !important;
+  font-weight: bold !important;
+  color: #ff3e6c !important;
+  transition: color 0.3s ease !important;
+}
+
+/* Сердечко всегда розовое, кроме активного состояния */
+.favorite-btn i:not(.active),
+.favorites-btn i:not(.active),
+.btn-icon[data-action="favorite"] i:not(.active),
+.product-card .btn-icon i:not(.active),
+.product-card [data-action="favorite"] i:not(.active),
+.products-grid .btn-icon i:not(.active),
+.products-grid [data-action="favorite"] i:not(.active) {
+  color: #ff3e6c !important;
+}
+
+/* Активное состояние сердечка */
+.favorite-btn.active i,
+.favorites-btn.active i,
+.btn-icon[data-action="favorite"].active i,
+.product-card .btn-icon.active i,
+.product-card [data-action="favorite"].active i,
+.products-grid .btn-icon.active i,
+.products-grid [data-action="favorite"].active i {
+  color: white !important;
+}
+
+/* Hover состояние сердечка */
+.favorite-btn:hover i,
+.favorites-btn:hover i,
+.btn-icon[data-action="favorite"]:hover i,
+.product-card .btn-icon:hover i,
+.product-card [data-action="favorite"]:hover i,
+.products-grid .btn-icon:hover i,
+.products-grid [data-action="favorite"]:hover i {
+  color: white !important;
+}
+
+/* Сердечко всегда розовое - универсальное правило */
+.favorite-btn i,
+.favorites-btn i,
+.btn-icon[data-action="favorite"] i,
+.product-card .btn-icon i,
+.product-card [data-action="favorite"] i,
+.products-grid .btn-icon i,
+.products-grid [data-action="favorite"] i,
+[data-theme="dark"] .favorite-btn i,
+[data-theme="dark"] .favorites-btn i,
+[data-theme="dark"] .btn-icon[data-action="favorite"] i,
+[data-theme="dark"] .product-card .btn-icon i,
+[data-theme="dark"] .product-card [data-action="favorite"] i,
+[data-theme="dark"] .products-grid .btn-icon i,
+[data-theme="dark"] .products-grid [data-action="favorite"] i,
+:root .favorite-btn i,
+:root .favorites-btn i,
+:root .btn-icon[data-action="favorite"] i,
+:root .product-card .btn-icon i,
+:root .product-card [data-action="favorite"] i,
+:root .products-grid .btn-icon i,
+:root .products-grid [data-action="favorite"] i {
+  color: #ff3e6c !important;
+}
+
+/* Дополнительные селекторы для всех возможных мест */
+i.fa-heart,
+.fa-heart,
+[class*="heart"] i,
+[class*="favorite"] i,
+button i.fa-heart,
+.btn i.fa-heart,
+.product-actions i.fa-heart,
+.product-info i.fa-heart,
+.card-actions i.fa-heart,
+.item-actions i.fa-heart,
+.actions i.fa-heart,
+.toolbar i.fa-heart,
+.controls i.fa-heart,
+.buttons i.fa-heart,
+.icons i.fa-heart,
+.fa-heart:before,
+i[class*="fa-heart"],
+[data-action*="favorite"] i,
+[data-action*="heart"] i,
+[title*="избранн"] i,
+[title*="favorite"] i,
+[aria-label*="избранн"] i,
+[aria-label*="favorite"] i {
+  color: #ff3e6c !important;
+}
+
+/* Специально для темной темы - все возможные селекторы */
+[data-theme="dark"] i.fa-heart,
+[data-theme="dark"] .fa-heart,
+[data-theme="dark"] [class*="heart"] i,
+[data-theme="dark"] [class*="favorite"] i,
+[data-theme="dark"] button i.fa-heart,
+[data-theme="dark"] .btn i.fa-heart,
+[data-theme="dark"] .product-actions i.fa-heart,
+[data-theme="dark"] .product-info i.fa-heart,
+[data-theme="dark"] .card-actions i.fa-heart,
+[data-theme="dark"] .item-actions i.fa-heart,
+[data-theme="dark"] .actions i.fa-heart,
+[data-theme="dark"] .toolbar i.fa-heart,
+[data-theme="dark"] .controls i.fa-heart,
+[data-theme="dark"] .buttons i.fa-heart,
+[data-theme="dark"] .icons i.fa-heart,
+[data-theme="dark"] .fa-heart:before,
+[data-theme="dark"] i[class*="fa-heart"],
+[data-theme="dark"] [data-action*="favorite"] i,
+[data-theme="dark"] [data-action*="heart"] i,
+[data-theme="dark"] [title*="избранн"] i,
+[data-theme="dark"] [title*="favorite"] i,
+[data-theme="dark"] [aria-label*="избранн"] i,
+[data-theme="dark"] [aria-label*="favorite"] i {
+  color: #ff3e6c !important;
+}
+
+/* Специально для светлой темы - все возможные селекторы */
+:root i.fa-heart,
+:root .fa-heart,
+:root [class*="heart"] i,
+:root [class*="favorite"] i,
+:root button i.fa-heart,
+:root .btn i.fa-heart,
+:root .product-actions i.fa-heart,
+:root .product-info i.fa-heart,
+:root .card-actions i.fa-heart,
+:root .item-actions i.fa-heart,
+:root .actions i.fa-heart,
+:root .toolbar i.fa-heart,
+:root .controls i.fa-heart,
+:root .buttons i.fa-heart,
+:root .icons i.fa-heart,
+:root .fa-heart:before,
+:root i[class*="fa-heart"],
+:root [data-action*="favorite"] i,
+:root [data-action*="heart"] i,
+:root [title*="избранн"] i,
+:root [title*="favorite"] i,
+:root [aria-label*="избранн"] i,
+:root [aria-label*="favorite"] i {
+  color: #ff3e6c !important;
+}
+
+/* Специальные стили для темной темы */
+[data-theme="dark"] .favorite-btn,
+[data-theme="dark"] .favorites-btn,
+[data-theme="dark"] .btn-icon[data-action="favorite"] {
+  background-color: rgba(30, 41, 59, 0.9) !important;
+  border: 2px solid #ff3e6c !important;
+  color: #ff3e6c !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+
+[data-theme="dark"] .favorite-btn:hover,
+[data-theme="dark"] .favorites-btn:hover,
+[data-theme="dark"] .btn-icon[data-action="favorite"]:hover {
+  background-color: #ff3e6c !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(255, 62, 108, 0.5) !important;
+}
+
+/* Специальные стили для светлой темы */
+:root .favorite-btn,
+:root .favorites-btn,
+:root .btn-icon[data-action="favorite"] {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border: 2px solid #ff3e6c !important;
+  color: #ff3e6c !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Кнопка удаления из корзины */
+.remove-from-cart-btn,
+.product-actions .btn[data-action="remove"] {
+  background-color: #dc3545 !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 8px 16px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+}
+
+.remove-from-cart-btn:hover,
+.product-actions .btn[data-action="remove"]:hover {
+  background-color: #c82333 !important;
+  transform: scale(1.05) !important;
+}
+
+/* Кнопки изменения количества */
+.quantity-btn {
+  background-color: #ff3e6c !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 50% !important;
+  width: 30px !important;
+  height: 30px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-weight: bold !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+.quantity-btn:hover {
+  background-color: #e91e63 !important;
+  transform: scale(1.1) !important;
+}
+
+.quantity-value {
+  color: var(--text-color) !important;
+  font-weight: 600 !important;
+  margin: 0 10px !important;
+  min-width: 20px !important;
+  text-align: center !important;
+  font-size: 16px !important;
+}
+
+/* Счетчики в корзине - простые стили */
+.product-quantity {
+  color: var(--text-color) !important;
+  font-size: 14px !important;
+  margin-bottom: 10px !important;
+}
+
+/* Кнопки +/- в корзине - простые стили */
+.quantity-btn {
+  background-color: #ff3e6c !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 50% !important;
+  width: 30px !important;
+  height: 30px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-weight: bold !important;
+  font-size: 16px !important;
+  margin: 0 5px !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+}
+
+.quantity-btn:hover {
+  background-color: #e91e63 !important;
+  transform: scale(1.1) !important;
+}
+
+/* Число количества - всегда черное на белом фоне */
+.quantity-value,
+#cart-container .quantity-value,
+#cart-container span.quantity-value,
+.product-quantity .quantity-value,
+.product-quantity span.quantity-value {
+  color: #000000 !important; /* Всегда черный цвет */
+  background-color: #ffffff !important; /* Белый фон */
+  border: 1px solid #e0e0e0 !important; /* Светлая граница */
+  border-radius: 4px !important; /* Скругленные углы */
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  margin: 0 10px !important;
+  min-width: 20px !important;
+  text-align: center !important;
+  display: inline-block !important;
+  padding: 4px 8px !important; /* Отступы для лучшей видимости */
+}
+
+
+/* Карточки товаров - все элементы */
+.product-card *,
+.product-card h3,
+.product-card h4,
+.product-card p,
+.product-card span,
+.product-card div {
+  color: var(--text-color) !important;
+}
+
+.product-card .product-title,
+.product-card .product-name {
+  color: var(--header-color) !important;
+}
+
+.product-card .product-brand,
+.product-card .brand {
+  color: var(--text-color) !important;
+}
+
+.product-card .product-price,
+.product-card .price {
+  color: #ff3e6c !important;
+}
+
+.product-card .product-color,
+.product-card .color {
+  color: var(--text-color) !important;
+}
+
+.product-card .product-size,
+.product-card .size {
+  color: var(--text-color) !important;
+}
+
+.product-card .product-stock,
+.product-card .stock {
+  color: var(--text-color) !important;
+}
+
+.product-card .product-description,
+.product-card .description {
+  color: var(--text-color) !important;
+}
+
+.product-card .product-features,
+.product-card .features {
+  color: var(--text-color) !important;
+}
+
+.product-card .product-specs,
+.product-card .specs {
+  color: var(--text-color) !important;
+}
+
+/* Универсальные селекторы для всех текстов */
+.product-card,
+.product-card *:not(.btn):not(.counter):not(.icon) {
+  color: var(--text-color) !important;
+}
+
+.product-card h1,
+.product-card h2,
+.product-card h3,
+.product-card h4,
+.product-card h5,
+.product-card h6 {
+  color: var(--header-color) !important;
+}
+
+/* Специальные элементы карточек */
+.product-card .current-price {
+  color: #ff3e6c !important;
+}
+
+.product-card .old-price {
+  color: var(--text-color) !important;
+  opacity: 0.7;
+}
+
+.product-card .discount {
+  color: white !important;
+  background-color: #ff3e6c !important;
+}
+
+/* Модальные окна товаров - все элементы */
+.modal-content *,
+.modal-content h1,
+.modal-content h2,
+.modal-content h3,
+.modal-content h4,
+.modal-content h5,
+.modal-content h6,
+.modal-content p,
+.modal-content span,
+.modal-content div,
+.modal-content li {
+  color: var(--text-color) !important;
+}
+
+.modal-content h1,
+.modal-content h2,
+.modal-content h3,
+.modal-content h4,
+.modal-content h5,
+.modal-content h6 {
+  color: var(--header-color) !important;
+}
+
+/* Модальные окна брендов */
+#advantage-modal .modal-content,
+#advantage-modal .modal-body,
+#advantage-modal .modal-body *,
+#advantage-modal .modal-body h1,
+#advantage-modal .modal-body h2,
+#advantage-modal .modal-body h3,
+#advantage-modal .modal-body h4,
+#advantage-modal .modal-body h5,
+#advantage-modal .modal-body h6,
+#advantage-modal .modal-body p,
+#advantage-modal .modal-body span,
+#advantage-modal .modal-body div,
+#advantage-modal .modal-body li {
+  color: var(--text-color) !important;
+  background-color: var(--card-bg) !important;
+}
+
+#advantage-modal .modal-body h1,
+#advantage-modal .modal-body h2,
+#advantage-modal .modal-body h3,
+#advantage-modal .modal-body h4,
+#advantage-modal .modal-body h5,
+#advantage-modal .modal-body h6 {
+  color: var(--header-color) !important;
+}
+
+/* Все модальные окна */
+.modal,
+.modal-content,
+.modal-body {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+}
+
+.modal-body * {
+  color: var(--text-color) !important;
+}
+
+.modal-body h1,
+.modal-body h2,
+.modal-body h3,
+.modal-body h4,
+.modal-body h5,
+.modal-body h6 {
+  color: var(--header-color) !important;
+}
+
+/* Дополнительные стили для темной темы модальных окон */
+[data-theme="dark"] .modal-body p {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .modal-body li {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .modal-body ul {
+  color: #cbd5e1 !important;
+}
+
+/* Специально для модальных окон брендов */
+.advantage-modal-content {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+}
+
+.advantage-modal-content * {
+  color: var(--text-color) !important;
+}
+
+.advantage-modal-content h1,
+.advantage-modal-content h2,
+.advantage-modal-content h3,
+.advantage-modal-content h4,
+.advantage-modal-content h5,
+.advantage-modal-content h6 {
+  color: var(--header-color) !important;
+}
+
+/* Дополнительные стили для модальных окон преимуществ */
+.advantage-details {
+  color: var(--text-color) !important;
+}
+
+.advantage-details p {
+  color: var(--text-color) !important;
+}
+
+.advantage-details h4 {
+  color: var(--header-color) !important;
+}
+
+.advantage-details ul {
+  color: var(--text-color) !important;
+}
+
+.advantage-details li {
+  color: var(--text-color) !important;
+}
+
+.advantage-benefits {
+  color: var(--text-color) !important;
+}
+
+.advantage-stats {
+  color: var(--text-color) !important;
+}
+
+.advantage-stat {
+  color: var(--text-color) !important;
+}
+
+.advantage-stat-number {
+  color: var(--header-color) !important;
+}
+
+.advantage-stat-label {
+  color: var(--text-color) !important;
+}
+
+/* Стили для модальных окон материалов */
+.materials-content {
+  color: var(--text-color) !important;
+}
+
+.material-feature {
+  color: var(--text-color) !important;
+}
+
+.material-text {
+  color: var(--text-color) !important;
+}
+
+.material-text h3 {
+  color: var(--header-color) !important;
+}
+
+.material-text p {
+  color: var(--text-color) !important;
+}
+
+.material-icon {
+  color: var(--primary) !important;
+}
+
+/* Темная тема для модальных окон материалов */
+[data-theme="dark"] .materials-content {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .material-feature {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .material-text {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .material-text h3 {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .material-text p {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .material-icon {
+  color: #ff3e6c !important;
+}
+
+/* Темная тема для карточек материалов */
+[data-theme="dark"] .material-feature {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%) !important;
+  border-left-color: #ff3e6c !important;
+}
+
+[data-theme="dark"] .material-text h3 {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .material-text p {
+  color: #cbd5e1 !important;
+}
+
+
+/* Страница товара - все элементы */
+.product-page *,
+.product-page h1,
+.product-page h2,
+.product-page h3,
+.product-page h4,
+.product-page h5,
+.product-page h6,
+.product-page p,
+.product-page span,
+.product-page div,
+.product-page li {
+  color: var(--text-color) !important;
+}
+
+.product-page h1,
+.product-page h2,
+.product-page h3,
+.product-page h4,
+.product-page h5,
+.product-page h6 {
+  color: var(--header-color) !important;
+}
+
+/* Универсальные селекторы для характеристик */
+.product-page div,
+.product-page span,
+.product-page p,
+.product-page li,
+.product-page td,
+.product-page th {
+  color: var(--text-color) !important;
+}
+
+.product-page h1,
+.product-page h2,
+.product-page h3,
+.product-page h4,
+.product-page h5,
+.product-page h6 {
+  color: var(--header-color) !important;
+}
+
+/* Специально для характеристик товара - все возможные селекторы */
+.product-specs,
+.product-specs *,
+.product-specs div,
+.product-specs span,
+.product-specs p,
+.product-specs li,
+.product-specs td,
+.product-specs th,
+.specifications,
+.specifications *,
+.specifications div,
+.specifications span,
+.specifications p,
+.specifications li,
+.specifications td,
+.specifications th,
+.characteristics,
+.characteristics *,
+.characteristics div,
+.characteristics span,
+.characteristics p,
+.characteristics li,
+.characteristics td,
+.characteristics th {
+  color: var(--text-color) !important;
+}
+
+.product-specs h1,
+.product-specs h2,
+.product-specs h3,
+.product-specs h4,
+.product-specs h5,
+.product-specs h6,
+.specifications h1,
+.specifications h2,
+.specifications h3,
+.specifications h4,
+.specifications h5,
+.specifications h6,
+.characteristics h1,
+.characteristics h2,
+.characteristics h3,
+.characteristics h4,
+.characteristics h5,
+.characteristics h6 {
+  color: var(--header-color) !important;
+}
+
+/* Принудительное переопределение для всех элементов товара */
+.product-page *:not(.btn):not(.counter):not(.icon),
+.product-info *:not(.btn):not(.counter):not(.icon),
+.product-details *:not(.btn):not(.counter):not(.icon),
+.product-specs *:not(.btn):not(.counter):not(.icon),
+.specifications *:not(.btn):not(.counter):not(.icon),
+.characteristics *:not(.btn):not(.counter):not(.icon) {
+  color: var(--text-color) !important;
+}
+
+/* Специально для характеристик - максимальная специфичность */
+div.product-specs,
+div.product-specs *,
+div.specifications,
+div.specifications *,
+div.characteristics,
+div.characteristics *,
+table.specs-table,
+table.specs-table *,
+table.specs-table th,
+table.specs-table td {
+  color: var(--text-color) !important;
+}
+
+div.product-specs h1,
+div.product-specs h2,
+div.product-specs h3,
+div.product-specs h4,
+div.product-specs h5,
+div.product-specs h6,
+div.specifications h1,
+div.specifications h2,
+div.specifications h3,
+div.specifications h4,
+div.specifications h5,
+div.specifications h6,
+div.characteristics h1,
+div.characteristics h2,
+div.characteristics h3,
+div.characteristics h4,
+div.characteristics h5,
+div.characteristics h6 {
+  color: var(--header-color) !important;
+}
+
+/* Модальное окно оформления заказа - фиксированный белый фон */
+.quick-order-container,
+.order-header,
+.order-steps,
+.order-content,
+.order-products-list,
+.order-form,
+.cart-order-items,
+.cart-order-item,
+.order-summary-card,
+.delivery-methods,
+.payment-methods {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: none !important;
+}
+
+.quick-order-container h1,
+.quick-order-container h2,
+.quick-order-container h3,
+.quick-order-container h4,
+.order-header h1,
+.order-header h2,
+.order-header h3,
+.order-header h4,
+.order-products-list h3,
+.order-form h3,
+.delivery-methods h4,
+.payment-methods h4 {
+  color: #000000 !important;
+}
+
+.quick-order-container p,
+.order-header p,
+.order-steps .step-text,
+.cart-order-item h4,
+.cart-order-item .item-info,
+.cart-order-item .item-brand,
+.cart-order-item .item-size,
+.cart-order-item .item-quantity,
+.order-summary-card .summary-row,
+.delivery-option .option-text,
+.delivery-option .option-title,
+.delivery-option .option-desc,
+.payment-option .option-text,
+.payment-option .option-title,
+.payment-option .option-desc,
+.quick-order-container *,
+.order-header *,
+.order-steps *,
+.order-content *,
+.order-products-list *,
+.order-form *,
+.cart-order-items *,
+.cart-order-item *,
+.order-summary-card *,
+.delivery-methods *,
+.payment-methods * {
+  color: #000000 !important;
+}
+
+/* Формы в заказе */
+.order-form .form-group label,
+.order-form input,
+.order-form textarea,
+.order-form select {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+  border: 1px solid #e0e0e0 !important;
+}
+
+.order-form input::placeholder,
+.order-form textarea::placeholder {
+  color: #666666 !important;
+  opacity: 1 !important;
+}
+
+/* Кнопки в заказе */
+.order-form .btn,
+.quick-order-container .btn {
+  background: var(--gradient) !important;
+  color: white !important;
+  border: none !important;
+}
+
+.order-form .btn:hover,
+.quick-order-container .btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(255, 62, 108, 0.4) !important;
+}
+
+/* Шаги заказа */
+.order-steps .step {
+  background-color: transparent !important;
+  border: none !important;
+  color: #000000 !important;
+}
+
+.order-steps .step.active {
+  background: transparent !important;
+  color: #000000 !important;
+}
+
+.order-steps .step-number {
+  background-color: #e0e0e0 !important;
+  color: #000000 !important;
+}
+
+.order-steps .step.active .step-number {
+  background-color: white !important;
+  color: #ff3e6c !important;
+}
+
+/* Опции доставки и оплаты */
+.delivery-option,
+.payment-option {
+  background-color: #ffffff !important;
+  border: 1px solid #e0e0e0 !important;
+  color: #000000 !important;
+}
+
+.delivery-option:hover,
+.payment-option:hover {
+  border-color: #ff3e6c !important;
+  background-color: #f8f9fa !important;
+}
+
+.delivery-option input[type="radio"]:checked + .option-content,
+.payment-option input[type="radio"]:checked + .option-content {
+  background-color: #f8f9fa !important;
+  border-color: #ff3e6c !important;
+}
+
+.delivery-option .option-content,
+.payment-option .option-content {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+.delivery-option .option-price,
+.payment-option .option-price {
+  color: #ff3e6c !important;
+  font-weight: 600 !important;
+}
+
+/* Итоговая сумма в заказе */
+.order-summary-card .summary-row.total {
+  background-color: #f8f9fa !important;
+  color: #000000 !important;
+  font-weight: 600 !important;
+}
+
+.order-summary-card .summary-row.total span:last-child {
+  color: #ff3e6c !important;
+  font-size: 18px !important;
+}
+
+/* Принудительное переопределение для всех текстов в модальном окне заказа */
+.quick-order-container *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.order-header *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.order-steps *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.order-content *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.order-products-list *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.order-form *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.cart-order-items *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.cart-order-item *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.order-summary-card *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.delivery-methods *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount),
+.payment-methods *:not(.btn):not(.quantity-btn):not(.current-price):not(.old-price):not(.discount) {
+  color: #000000 !important;
+}
+
+/* AI Помощник - адаптивность для тем */
+.ai-assistant {
+  position: fixed !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  z-index: 1000 !important;
+}
+
+.ai-toggle {
+  background: var(--gradient) !important;
+  color: white !important;
+  border: none !important;
+  box-shadow: 0 4px 20px rgba(255, 62, 108, 0.3) !important;
+}
+
+.ai-toggle:hover {
+  transform: scale(1.1) !important;
+}
+
+.ai-chat {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.ai-header {
+  background: var(--gradient) !important;
+  color: white !important;
+}
+
+.ai-close {
+  color: white !important;
+  background: none !important;
+  border: none !important;
+}
+
+.ai-messages {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+}
+
+.ai-message {
+  color: var(--text-color) !important;
+}
+
+.ai-message.bot {
+  background-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+}
+
+.ai-message.user {
+  background: var(--gradient) !important;
+  color: white !important;
+}
+
+.ai-input {
+  background-color: var(--card-bg) !important;
+  border-top: 1px solid var(--border-color) !important;
+}
+
+.ai-input input {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.ai-input input::placeholder {
+  color: var(--text-color) !important;
+  opacity: 0.7 !important;
+}
+
+.ai-input button {
+  background: var(--gradient) !important;
+  color: white !important;
+  border: none !important;
+}
+
+/* Адаптивность для тем */
+@media (max-width: 768px) {
+  .section-title {
+    color: var(--header-color) !important;
+  }
+}

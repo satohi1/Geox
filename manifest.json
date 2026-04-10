@@ -1,0 +1,9 @@
+{
+  "name": "M.Geox - Экипировка",
+  "short_name": "M.Geox",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#ff3e6c"
+}
+
