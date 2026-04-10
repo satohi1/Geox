@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>M.Geox - Профессиональная экипировка для мотокросса и UFC</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="themes.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
+</head>
+<body>
+    <!-- Премиальный загрузочный экран -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <div class="preloader-logo-icon">
+                    <img src="Geox/logo2.jpg" alt="Логотип" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+                </div>
+                <div class="preloader-logo-text">M.<span>Geox</span></div>
+            </div>
+            <div class="preloader-progress">
+                <div class="preloader-bar">
+                    <div class="preloader-fill"></div>
+                </div>
+                <div class="preloader-percentage">0%</div>
+            </div>
+            <div class="preloader-message">Загружаем лучшую экипировку...</div>
+            <div class="preloader-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="preloader-background">
+            <div class="preloader-gradient"></div>
+        </div>
+    </div>
+
+    <!-- Верхняя информационная панель -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-left-info">
+                    <div class="top-links">
+                        <a href="#" id="about-link"><i class="fas fa-building"></i> О компании</a>
+                        <a href="#" id="news-link"><i class="fas fa-newspaper"></i> Новости</a>
+                        <a href="#" id="contacts-link"><i class="fas fa-address-book"></i> Контакты</a>
+                    </div>
+                </div>
+                <div class="top-right-info">
+                    <!-- Реальное время с анимацией -->
+                    <div class="realtime-clock">
+                        <div class="clock-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="clock-content">
+                            <div class="clock-time" id="currentTime">00:00:00</div>
+                            <div class="clock-date" id="currentDate">Понедельник, 1 января 2024</div>
+                        </div>
+                        <div class="clock-pulse"></div>
+                    </div>
+                    <a href="#" class="top-share-btn" onclick="openShareSiteModal(); return false;" title="Поделиться сайтом">
+                        <i class="fas fa-share-alt"></i>
+                    </a>
+                    <div class="social-links">
+                        <a href="https://vk.com/1shok" target="_blank">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                        <a href="https://t.me/shok_sb" target="_blank">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="https://www.instagram.com/1shok_sb" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <a href="#" class="logo" data-section="home">
+                    <div class="logo-icon">
+                        <img src="Geox/logo2.jpg" alt="Логотип" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+                    </div>
+                    <div class="logo-text">M.<span>Geox</span></div>
+                </a>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Поиск по каталогу...">
+                    <button id="searchButton"><i class="fas fa-search"></i></button>
+                    <div class="autocomplete" id="autocomplete"></div>
+                </div>
+                <div class="user-actions">
+                    <!-- Добавь этот код в header-top после user-actions -->
+                    <div class="theme-switcher">
+                        <input type="checkbox" id="theme-toggle" hidden>
+                        <label for="theme-toggle" class="theme-btn">
+                            <i class="fas fa-sun"></i>
+                            <i class="fas fa-moon"></i>
+                        </label>
+                    </div>
+                    <div class="action-item">
+                        <a href="#" class="action-btn" id="favoritesLink">
+                            <i class="fas fa-heart"></i>
+                            Избранное
+                        </a>
+                        <span class="counter" id="favoritesCount">0</span>
+                    </div>
+                    <div class="action-item">
+                        <a href="#" class="action-btn" id="cartLink">
+                            <i class="fas fa-shopping-cart"></i>
+                            Корзина
+                        </a>
+                        <span class="counter" id="cartCount">0</span>
+                    </div>
+                    <div class="user-profile">
+                        <a href="#" class="action-btn" id="loginLink">
+                            <i class="fas fa-user"></i>
+                            Войти
+                        </a>
+                        <div class="profile-dropdown" id="profileDropdown">
+                            <a href="#" id="profileLink"><i class="fas fa-user-circle"></i>Профиль</a>
+                            <a href="#" id="ordersLink"><i class="fas fa-shopping-bag"></i>Заказы</a>
+                            <a href="#" id="reviewsLink"><i class="fas fa-star"></i>Мои отзывы</a>
+                            <a href="#" id="logoutLink"><i class="fas fa-sign-out-alt"></i>Выйти</a>
+                        </div>
+                    </div>
+                    
+                            </div>
+        </div>
+    </div>
+    <nav>
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-section="home">Главная</a></li>
+                <li><a href="#" class="nav-link" data-section="motocross">Мотокросс</a></li>
+                <li><a href="#" class="nav-link" data-section="ufc">UFC</a></li>
+                <li><a href="#" class="nav-link" id="delivery-link">Доставка</a></li>
+                <li><a href="#" class="nav-link" id="payment-link">Оплата</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+    <!-- Главная страница -->
+    <section id="home" class="page-section active">
+        <!-- Слайдер -->
+    <div class="hero-slider">
+        <div class="slides">
+            <!-- Слайд 1 - Профессиональная экипировка -->
+            <div class="slide" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);">
+                <div class="product-card-slide">
+                    <div class="text-content">
+                        <h1>M.Geox - Профессиональная экипировка</h1>
+                        <p>Лучшие бренды для мотокросса и UFC. Качество, проверенное профессионалами.</p>
+                        <a href="#" class="btn btn-primary" data-section="motocross">Смотреть каталог</a>
+                    </div>
+                    
+                    <div class="image-content">
+                        <img src="Geox/photo_2025-08-26_22-25-53.jpg" alt="Профессиональная экипировка">
+                    </div>
+                    
+                    <div class="features-content">
+                        <h3>Наши преимущества:</h3>
+                        <ul>
+                            <li>Только оригинальные бренды</li>
+                            <li>Профессиональные консультации</li>
+                            <li>Гарантия качества</li>
+                            <li>Быстрая доставка</li>
+                            <li>Выгодные цены</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary" onclick="scrollToBrands()">О брендах</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Слайд 2 - Экипировка для мотокросса -->
+            <div class="slide" style="background: linear-gradient(135deg, #1e293b 0%, #334155 100%);">
+                <div class="product-card-slide">
+                    <div class="text-content">
+                        <h1>ЭКИПИРОВКА ДЛЯ МОТОКРОССА</h1>
+                        <p>Шлемы, защита, форма и аксессуары от ведущих мировых брендов</p>
+                        <a href="#" class="btn btn-primary" data-section="motocross">Смотреть каталог</a>
+                    </div>
+                    
+                    <div class="image-content">
+                        <img src="Geox/photo_2025-08-26_22-29-59.jpg" alt="Экипировка для мотокросса">
+                    </div>
+                    
+                    <div class="features-content">
+                        <h3>Ключевые свойства:</h3>
+                        <ul>
+                            <li>Прочность каркаса</li>
+                            <li>Система вентиляции</li>
+                            <li>Современный дизайн</li>
+                            <li>Легкий вес</li>
+                            <li>Сертификация качества</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary" onclick="openMaterialsModal('motocross')">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Слайд 3 - Одежда для UFC -->
+            <div class="slide" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);">
+                <div class="product-card-slide">
+                    <div class="text-content">
+                        <h1>ОДЕЖДА ДЛЯ UFC</h1>
+                        <p>Специальная экипировка для смешанных единоборств от лучших брендов</p>
+                        <a href="#" class="btn btn-primary" data-section="ufc">Смотреть каталог</a>
+                    </div>
+                    
+                    <div class="image-content">
+                        <img src="Geox/photo_2025-10-18_21-32-13.jpg" alt="Одежда для UFC">
+                    </div>
+                    
+                    <div class="features-content">
+                        <h3>Особенности:</h3>
+                        <ul>
+                            <li>Дышащие материалы</li>
+                            <li>Максимальная подвижность</li>
+                            <li>Прочность и износостойкость</li>
+                            <li>Специальная защита</li>
+                            <li>Стильный дизайн</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary" onclick="openMaterialsModal('ufc')">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Слайд 4 - Качественные товары -->
+            <div class="slide" style="background: linear-gradient(135deg, #1e293b 0%, #334155 100%);">
+                <div class="product-card-slide">
+                    <div class="text-content">
+                        <h1>ТОЛЬКО КАЧЕСТВЕННЫЕ ТОВАРЫ</h1>
+                        <p>Мы тщательно отбираем продукцию для наших клиентов. Гарантия подлинности и надежности.</p>
+                        <a href="#" class="btn btn-primary" data-section="ufc">Смотреть каталог</a>
+                    </div>
+                    
+                    <div class="image-content">
+                        <img src="Geox/photo_2025-08-26_22-30-36.jpg" alt="Качественные товары">
+                    </div>
+                    
+                    <div class="features-content">
+                        <h3>Наши гарантии:</h3>
+                        <ul>
+                            <li>100% оригинальная продукция</li>
+                            <li>Сертификаты качества</li>
+                            <li>Профессиональный подбор</li>
+                            <li>Техническая поддержка</li>
+                            <li>Гарантия возврата</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary" onclick="openWarrantyModal()">О гарантиях</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-nav">
+            <div class="slider-dot active" data-slide="0"></div>
+            <div class="slider-dot" data-slide="1"></div>
+            <div class="slider-dot" data-slide="2"></div>
+            <div class="slider-dot" data-slide="3"></div>
+        </div>
+    </div>
+</div>  
+        <div class="container">
+            <div class="section">
+                <h2 class="section-title">Наши преимущества</h2>
+                <div class="advantages-grid">
+    <div class="advantage-card">
+        <div class="advantage-icon" onclick="openAdvantageModal('delivery')">
+            <i class="fas fa-shipping-fast"></i>
+        </div>
+        <h3>Быстрая доставка</h3>
+        <p>Доставляем заказы по всей стране в кратчайшие сроки от 1 дня</p>
+    </div>
+    <div class="advantage-card">
+        <div class="advantage-icon" onclick="openAdvantageModal('quality')">
+            <i class="fas fa-medal"></i>
+        </div>
+        <h3>Гарантия качества</h3>
+        <p>Только оригинальная продукция от ведущих мировых брендов</p>
+    </div>
+    <div class="advantage-card">
+        <div class="advantage-icon" onclick="openAdvantageModal('support')">
+            <i class="fas fa-headset"></i>
+        </div>
+        <h3>Профессиональная поддержка</h3>
+        <p>Консультации по подбору экипировки от опытных специалистов</p>
+    </div>
+    <div class="advantage-card">
+        <div class="advantage-icon" onclick="openAdvantageModal('return')">
+            <i class="fas fa-undo-alt"></i>
+        </div>
+        <h3>Легкий возврат</h3>
+        <p>Удобный возврат товара в течение 30 дней без лишних вопросов</p>
+    </div>
+</div>
+            </div>
+            
+            <div class="section">
+    <h2 class="section-title">Наши бренды</h2>
+    <div class="brands-grid">
+        <div class="brand-card" data-brand="fox">
+            <img src="бренды/fox.png" alt="Fox" class="brand-image">
+        </div>
+        <div class="brand-card" data-brand="oneal">
+            <img src="бренды/oneal.png" alt="Oneal" class="brand-image">
+        </div>
+        <div class="brand-card" data-brand="leatt">
+            <img src="бренды/leatt.png" alt="Leatt" class="brand-image">
+        </div>
+        <div class="brand-card" data-brand="fasthouse">
+            <img src="бренды/FastHouse.png" alt="FastHouse" class="brand-image">
+        </div>
+        <div class="brand-card" data-brand="venum">
+            <img src="бренды/venum.png" alt="Venum" class="brand-image">
+        </div>
+        <div class="brand-card" data-brand="tiger">
+            <img src="бренды/tiger.png" alt="Tiger Muay Thai" class="brand-image">
+        </div>
+    </div>
+</div>
+            
+             
+            <!-- Эпический баннер с видео -->
+<!-- Эпический баннер с видео -->
+<div class="epic-banner">
+    <!-- Видео фон -->
+    <video class="epic-video" autoplay muted loop playsinline>
+        <source src="Geox/leatt.mp4" type="video/mp4">
+        Ваш браузер не поддерживает видео.
+    </video>
+    
+    <!-- Затемнение для лучшей читаемости текста -->
+    <div class="epic-video-overlay"></div>
+    
+    <div class="epic-content">
+        <div class="epic-logo">
+            <div class="epic-logo-icon">
+                <img src="Geox/logo2.jpg" alt="Логотип" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+            </div>
+            <div class="epic-logo-text">M.<span>Geox</span></div>
+        </div>
+        <div class="epic-address">Ростов-на-Дону</div>
+        <div class="epic-tagline">Профессиональная экипировка для настоящих чемпионов</div>
+    </div>
+</div>
+                
+               
+            
+            <div class="section">
+                <h2 class="section-title">Популярные товары</h2>
+                <div class="products-grid" id="home-products">
+                    <!-- Товары будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Экипировка для мотокросса -->
+    <section id="motocross" class="page-section">
+        <div class="container">
+            <div class="section">
+                <h2 class="section-title">Экипировка для мотокросса</h2>
+                <div class="products-grid" id="motocross-products">
+                    <!-- Товары будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Одежда для UFC -->
+    <section id="ufc" class="page-section">
+        <div class="container">
+            <div class="section">
+                <h2 class="section-title">Одежда для UFC</h2>
+                <div class="products-grid" id="ufc-products">
+                    <!-- Товары будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Страница товара -->
+    <section id="product" class="page-section">
+        <div class="container">
+            <div class="product-page" id="product-page-content">
+                <!-- Содержимое страницы товара будет добавлено через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Избранное -->
+    <section id="favorites" class="page-section">
+        <div class="container">
+            <div class="section">
+                <h2 class="section-title">Избранное</h2>
+                <div id="favorites-container" class="products-grid">
+                    <!-- Товары из избранного будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Корзина -->
+    <section id="cart" class="page-section">
+        <div class="container">
+            <div class="section">
+                <h2 class="section-title">Корзина</h2>
+                <div id="cart-container" class="products-grid">
+                    <!-- Товары в корзине будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Профиль пользователя -->
+    <section id="profile" class="page-section">
+        <div class="container">
+            <div class="section">
+                <h2 class="section-title">Личный кабинет</h2>
+                <div id="profile-container">
+                    <!-- Содержимое профиля будет добавлено через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Страница поиска -->
+    <section id="search" class="page-section">
+        <div class="container">
+            <div class="search-results">
+                <div class="search-info">
+                    <h2>Результаты поиска: <span class="search-query" id="searchQuery"></span></h2>
+                    <div class="results-count">Найдено товаров: <span id="resultsCount">0</span></div>
+                </div>
+                <div class="products-grid" id="search-results">
+                    <!-- Результаты поиска будут добавлены через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">
+                            <img src="Geox/logo2.jpg" alt="Логотип" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+                        </div>
+                        <div class="footer-logo-text">M.<span>Geox</span></div>
+                    </div>
+                    <p>Интернет-магазин профессиональной экипировки для мотокросса и UFC. Мы предлагаем только качественные товары от проверенных брендов.</p>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Ростов-На-Дону</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>mgeox@internet.ru</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+7 (938) 122-24-69</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Разделы</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-section="home"><i class="fas fa-chevron-right"></i> <span>Главная</span></a></li>
+                        <li><a href="#" class="nav-link" data-section="motocross"><i class="fas fa-chevron-right"></i> <span>Мотокросс</span></a></li>
+                        <li><a href="#" class="nav-link" data-section="ufc"><i class="fas fa-chevron-right"></i> <span>UFC</span></a></li>
+                        <li><a href="#" id="footer-favorites"><i class="fas fa-chevron-right"></i> <span>Избранное</span></a></li>
+                        <li><a href="#" id="footer-cart"><i class="fas fa-chevron-right"></i> <span>Корзина</span></a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="#" id="footer-delivery"><i class="fas fa-chevron-right"></i> <span>Доставка</span></a></li>
+                        <li><a href="#" id="footer-payment"><i class="fas fa-chevron-right"></i> <span>Способы оплаты</span></a></li>
+                        <li><a href="#" id="footer-warranty"><i class="fas fa-chevron-right"></i> <span>Гарантии и возвраты</span></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 M.Geox. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div id="delivery-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Доставка</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>Общие условия</h3>
+                <p>Способ, стоимость и время доставки оговаривается с менеджером при оформлении заказа.</p>
+                
+                <h3>ВАЖНО</h3>
+                <p>Уточняйте технические параметры и рабочие характеристики техники ДО момента покупки. В обязанность курьеров не входит консультирование покупателей по вопросам купленного товара.</p>
+                
+                <h3>Проверка товара при доставке</h3>
+                <p>Во время доставки рекомендуется сразу осмотреть товар и проверить:</p>
+                <ul>
+                    <li>Комплектацию</li>
+                    <li>Работоспособность товара</li>
+                    <li>Соответствие товара тому, что заказали</li>
+                </ul>
+                
+                <h3>Адрес доставки покупки</h3>
+                <p>Доставка осуществляется по адресу, который указали при оформлении заказа в интернет-магазине. После оформления менеджер свяжется по указанному телефону для уточнения адреса и времени.</p>
+                <p>Если после отгрузки купленных товаров адрес доставки изменился, то сроки ожидания товара могут увеличиться.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Способы оплаты</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>Поддерживаемые платежные системы</h3>
+                <div class="payment-methods">
+                    <div class="payment-method">
+                        <div class="payment-icon">
+                            <i class="fab fa-cc-mir"></i>
+                        </div>
+                        <div class="payment-name">МИР</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">
+                            <i class="fab fa-cc-visa"></i>
+                        </div>
+                        <div class="payment-name">VISA</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">
+                            <i class="fab fa-cc-mastercard"></i>
+                        </div>
+                        <div class="payment-name">Mastercard</div>
+                    </div>
+                    <div class="payment-method">
+                        <div class="payment-icon">
+                            <i class="fab fa-cc-jcb"></i>
+                        </div>
+                        <div class="payment-name">JCB</div>
+                    </div>
+                </div>
+                
+                <h3>Безопасность платежей</h3>
+                <p>Для оплаты (ввода реквизитов Вашей карты) Вы будете перенаправлены на платёжный шлюз ПАО СБЕРБАНК. Соединение с платёжным шлюзом и передача информации осуществляется в защищённом режиме с использованием протокола шифрования SSL.</p>
+                <p>В случае если Ваш банк поддерживает технологию безопасного проведения интернет-платежей Verified By Visa, MasterCard SecureCode, MIR Accept, J-Secure, для проведения платежа также может потребоваться ввод специального пароля.</p>
+                <p>Настоящий сайт поддерживает 256-битное шифрование. Конфиденциальность сообщаемой персональной информации обеспечивается ПАО СБЕРБАНК. Введённая информация не будет предоставлена третьим лицам за исключением случаев, предусмотренных законодательством РФ.</p>
+                <p>Проведение платежей по банковским картам осуществляется в строгом соответствии с требованиями платёжных систем МИР, Visa Int., MasterCard Europe Sprl, JCB.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="warranty-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Гарантии и возвраты</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>Сроки начала гарантии</h3>
+                <p>Срок гарантийного обслуживания начинается:</p>
+                <ul>
+                    <li>с момента, когда товар передан потребителю, если договором не предусмотрено иное;</li>
+                    <li>с момента изготовления при условии, если установить день покупки невозможно;</li>
+                    <li>при передаче товара компании-перевозчику, если товар куплен в интернет-магазине.</li>
+                </ul>
+                
+                <h3>Что входит в гарантийное обслуживание?</h3>
+                <p>Гарантийное обслуживание товара включает в себя:</p>
+                <ul>
+                    <li>устранение недостатков товара силами магазина;</li>
+                    <li>обмен на такой же товар без доплаты;</li>
+                    <li>обмен на похожий товар с доплатой, если стоимость нового товара превышает цену уже купленного;</li>
+                    <li>возврат товара в магазин и перечисление денежных средств на реквизиты покупателя.</li>
+                </ul>
+                
+                <h3>Обмен и возврат товаров ненадлежащего качества</h3>
+                <p>Если покупатель обнаружил недостатки товара после его покупки, то он может обратиться к продавцу с целью замены купленного товара на другой. Замена осуществляется в период 7 дней со дня обращения к продавцу. В случае назначения экспертизы на соответствие товара установленным нормам, обмен производится в срок до 20 дней.</p>
+                <p>Если товар является технически сложным (мотоциклы, питбайки и другая техника магазина), то продукция ненадлежащего качества заменяется на такой же товар или аналог с пересчетом стоимости покупки. Вернуть товар возможно после аннулирования договора купли-продажи, после этого деньги за товар возвращаются на счет покупателя.</p>
+                
+                <h3>Возврат денег за товар</h3>
+                <p>Если покупка совершалась за наличный расчет в мотосалоне, деньги возвращаются на кассе в пределах 10 дней с момента возврата товара и обращения в магазин.</p>
+                <p>При покупке товара через безналичный расчет деньги возвращаются через зачисление их на банковский счет покупателя в течение 10 календарных days.</p>
+                <p>В случае, если товар был куплен с использованием банковской карты, денежные средства после возврата товара поступают на реквизиты той же карты, с помощью которой был оплачен товар.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно для отзыва -->
+    <div id="review-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Оставить отзыв</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="review-form">
+                    <div class="form-group">
+                        <label for="review-rating">Оценка товара *</label>
+                        <div class="rating-stars">
+                            <input type="radio" id="star5" name="rating" value="5">
+                            <label for="star5" class="star">★</label>
+                            <input type="radio" id="star4" name="rating" value="4">
+                            <label for="star4" class="star">★</label>
+                            <input type="radio" id="star3" name="rating" value="3">
+                            <label for="star3" class="star">★</label>
+                            <input type="radio" id="star2" name="rating" value="2">
+                            <label for="star2" class="star">★</label>
+                            <input type="radio" id="star1" name="rating" value="1">
+                            <label for="star1" class="star">★</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="review-text">Текст отзыва *</label>
+                        <textarea id="review-text" name="text" placeholder="Поделитесь своим мнением о товаре..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="review-pros">Плюсы</label>
+                        <textarea id="review-pros" name="pros" placeholder="Что вам понравилось..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="review-cons">Минусы</label>
+                        <textarea id="review-cons" name="cons" placeholder="Что можно улучшить..."></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary close-modal">Отмена</button>
+                        <button type="submit" class="btn btn-primary">Отправить отзыв</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальные окна для верхней панели -->
+    <div id="about-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>О компании</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>M.Geox - Профессиональная экипировка</h3>
+                <p>Мы - ведущий поставщик профессиональной экипировки для мотокросса и UFC в России. Наша компания была основана в 2010 году и с тех пор мы заслужили доверие тысяч спортсменов по всей стране.</p>
+                
+                <h3>Наша миссия</h3>
+                <p>Предоставлять спортсменам доступ к лучшему оборудованию и экипировке от мировых брендов, помогая им достигать максимальных результатов в своих дисциплинах.</p>
+                
+                <h3>Наши ценности</h3>
+                <ul>
+                    <li>Качество - мы тщательно отбираем каждый товар в нашем ассортименте</li>
+                    <li>Профессионализм - наши консультанты сами являются спортсменами</li>
+                    <li>Надежность - мы гарантируем подлинность всей продукции</li>
+                    <li>Сервис - мы обеспечиваем полную поддержку нашим клиентам</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="news-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Новости</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>Последние новости M.Geox</h3>
+                
+                <h4>Новая коллекция Fox 2023</h4>
+                <p>В продажу поступила новая коллекция экипировки Fox для мотокросса сезона 2023. Инновационные материалы, улучшенная защита и стильный дизайн.</p>
+                
+                <h4>Специальное предложение для клубов</h4>
+                <p>Теперь спортивные клубы могут получить специальные условия сотрудничества и скидки на оптовые заказы. Подробности у наших менеджеров.</p>
+                
+                <h4>Расширение ассортимента UFC</h4>
+                <p>Мы значительно расширили ассортимент экипировки для смешанных единоборств. Теперь в наличии формы и аксессуары от ведущих брендов.</p>
+                
+                <h4>Открытие выставочного зала</h4>
+                <p>Рады сообщить об открытии нашего нового выставочного зала в Ростове-на-Дону. Приходите и оцените экипировку вживую!</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="contacts-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Контакты</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>Контактная информация</h3>
+                
+                <div class="contact-item" style="margin-bottom: 20px;">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span><strong>Адрес:</strong> Ростов-на-Дону</span>
+                </div>
+                
+                <div class="contact-item" style="margin-bottom: 20px;">
+                    <i class="fas fa-envelope"></i>
+                    <span><strong>Email:</strong> mgeox@internet.ru</span>
+                </div>
+                
+                <div class="contact-item" style="margin-bottom: 20px;">
+                    <i class="fas fa-phone"></i>
+                    <span><strong>Телефон:</strong> +7 (938) 122-24-69</span>
+                </div>
+                
+                <div class="contact-item" style="margin-bottom: 20px;">
+                    <i class="fas fa-clock"></i>
+                    <span><strong>Режим работы:</strong> Пн-Пт: 9:00-18:00, Сб: 10:00-16:00, Вс: выходной</span>
+                </div>
+                
+                <h3>Обратная связь</h3>
+                <p>Если у вас есть вопросы или предложения, вы можете связаться с нами по указанным контактам или заполнить форму обратной связи на сайте. Наши менеджеры ответят вам в течение рабочего дня.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно авторизации -->
+    <div id="auth-modal" class="modal auth-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Вход в аккаунт</h2>
+                <div id="login-errors" class="error-messages" style="display: none;"></div>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="auth-form" id="login-form">
+                    <h2>Вход в личный кабинет</h2>
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Пароль</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="button" class="form-submit" id="login-btn">Войти</button>
+                    <div class="form-links">
+                        <a href="#" id="show-register">Зарегистрироваться</a> | 
+                        <a href="#" id="forgot-password">Забыли пароль?</a>
+                    </div>
+                </div>
+                
+                <div class="auth-form" id="register-form" style="display: none;">
+                    <h2>Регистрация</h2>
+                    <div id="register-errors" class="error-messages" style="display: none;"></div>
+                    <div class="form-group">
+                        <label for="register-name">Имя</label>
+                        <input type="text" id="register-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-email">Email</label>
+                        <input type="email" id="register-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-password">Пароль</label>
+                        <input type="password" id="register-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-confirm">Подтвердите пароль</label>
+                        <input type="password" id="register-confirm" required>
+                    </div>
+                    <button type="button" class="form-submit" id="register-btn">Зарегистрироваться</button>
+                    <div class="form-links">
+                        <a href="#" id="show-login">Уже есть аккаунт? Войти</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Модальные окна для преимуществ -->
+    <div id="advantage-modal" class="modal">
+        <div class="modal-content advantage-modal-content">
+            <div class="modal-header">
+                <h2 id="advantage-modal-title">Быстрая доставка</h2>
+                <button class="close-modal" onclick="closeAdvantageModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="advantage-modal-content">
+                    <!-- Контент будет заполнен через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <!-- === ИНСТРУКЦИЯ ПО ЗАМЕНЕ ЛОГОТИПОВ НА ИЗОБРАЖЕНИЯ === -->
+    <!-- 
+    СПОСОБ 1 - АВТОМАТИЧЕСКАЯ ЗАМЕНА (РЕКОМЕНДУЕТСЯ):
+    
+    1. Откройте файл script.js
+    2. Найдите строку: const CUSTOM_LOGO_PATH = '';
+    3. Вставьте путь к вашему изображению между кавычками:
+       const CUSTOM_LOGO_PATH = 'images/my-logo.png';
+    4. Сохраните файл и обновите страницу
+    
+    ПРИМЕРЫ ПУТЕЙ:
+    - 'images/my-logo.png' (файл в папке images)
+    - 'Geox/my-photo.jpg' (файл в папке Geox)
+    - 'https://example.com/logo.png' (изображение из интернета)
+    
+    СПОСОБ 2 - РУЧНАЯ ЗАМЕНА:
+    
+    1. Откройте консоль браузера (F12)
+    2. Выполните команду: replaceLogosWithImage('ПУТЬ_К_ВАШЕМУ_ИЗОБРАЖЕНИЮ')
+    
+    ПРИМЕРЫ:
+    replaceLogosWithImage('images/my-logo.png')
+    replaceLogosWithImage('Geox/my-photo.jpg')
+    
+    ДЛЯ ВОССТАНОВЛЕНИЯ СТАНДАРТНЫХ ЛОГОТИПОВ:
+    restoreDefaultLogos()
+    
+    ВАЖНО:
+    - Изображение отображается как квадрат с закругленными углами
+    - Поддерживаются форматы: PNG, JPG, JPEG, GIF, SVG
+    - Логотипы заменяются в 4 местах: загрузочный экран, шапка, баннер, подвал
+    -->
+    
+            <!-- Добавь этот код перед закрывающим body -->
+        <div class="ai-assistant">
+            <button class="ai-toggle">
+                <i class="fas fa-robot"></i>
+            </button>
+            <div class="ai-chat">
+                <div class="ai-header">
+                    <span>Помощник M.Geox</span>
+                    <button class="ai-close"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="ai-messages">
+                    <div class="ai-message bot">
+                        Привет! Я помогу подобрать экипировку. Какой вид спорта вас интересует?
+                    </div>
+                </div>
+                <div class="ai-input">
+                    <input type="text" placeholder="Задайте вопрос...">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <!-- Модальное окно материалов для мотокросса -->
+<div id="motocross-materials-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Технологии материалов для мотокросса</h2>
+            <button class="close-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="materials-content">
+                <div class="material-feature">
+                    <div class="material-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="material-text">
+                        <h3>Инновационные композитные материалы</h3>
+                        <p>Используем углеродное волокно и кевлар для максимальной защиты при минимальном весе. Эти материалы поглощают ударные нагрузки до 40% эффективнее традиционных пластиков.</p>
+                    </div>
+                </div>
+                
+                <div class="material-feature">
+                    <div class="material-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <div class="material-text">
+                        <h3>Умная система вентиляции</h3>
+                        <p>Многоуровневая циркуляция воздуха с технологией Dynamic Airflow. 15+ вентиляционных каналов обеспечивают оптимальный температурный режим даже при экстремальных нагрузках.</p>
+                    </div>
+                </div>
+                
+                <div class="material-feature">
+                    <div class="material-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div class="material-text">
+                        <h3>Гидрофобные покрытия</h3>
+                        <p>Нано-покрытие DWR (Durable Water Repellent) отталкивает воду и грязь, сохраняя легкость экипировки и комфорт спортсмена в любых погодных условиях.</p>
+                    </div>
+                </div>
+                
+                <div class="material-feature">
+                    <div class="material-icon">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                    </div>
+                    <div class="material-text">
+                        <h3>4D-адаптивные ткани</h3>
+                        <p>Материалы с памятью формы, которые подстраиваются под анатомию спортсмена. Растягиваются в 4 направлениях, обеспечивая полную свободу движений без потери защитных свойств.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно материалов для UFC -->
+<div id="ufc-materials-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Технологии материалов для UFC</h2>
+            <button class="close-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="materials-content">
+                <div class="material-feature">
+                    <div class="material-icon">
+                        <i class="fas fa-fist-raised"></i>
+                    </div>
+                    <div class="material-text">
+                        <h3>Бактерицидные ткани SilverTech</h3>
+                        <p>Инновационная технология с ионами серебра, уничтожающая 99.9% бактерий. Обеспечивает гигиену во время интенсивных тренировок и предотвращает появление неприятных запахов.</p>
+                    </div>
+                </div>
+                
+                <div class="material-feature">
+                    <div class="material-icon">
+                        <i class="fas fa-compress-arrows-alt"></i>
+                    </div>
+                    <div class="material-text">
+                        <h3>Компрессионные материалы PowerFlex</h3>
+                        <p>Улучшают кровообращение и поддерживают мышцы, снижая усталость на 25%. Эластичная структура обеспечивает полную свободу движений для любых техник единоборств.</p>
+                    </div>
+                </div>
+                
+                <div class="material-feature">
+                    <div class="material-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div class="material-text">
+                        <h3>Влагоотводящая технология DryZone</h3>
+                        <p>Многослойная система отвода пота от тела. Внешний слой быстро испаряет влагу, внутренний - впитывает, сохраняя кожу сухой даже при максимальных нагрузках.</p>
+                    </div>
+                </div>
+                
+                <div class="material-feature">
+                    <div class="material-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <div class="material-text">
+                        <h3>Терморегулирующие мембраны</h3>
+                        <p>Умные материалы адаптируются к температуре тела, сохраняя оптимальный тепловой баланс. Не перегреваются летом и не охлаждаются зимой.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Модальное окно для выбора соцсетей -->
+    <div class="share-overlay" id="shareOverlay">
+        <div class="share-modal">
+            <button class="share-modal-close" id="closeShareModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="share-modal-header">
+                <h3>Поделиться товаром</h3>
+                <p>Выберите способ</p>
+            </div>
+            <div class="share-social-list">
+                <div class="share-social-item" data-share="vk">
+                    <div class="share-social-icon vk">
+                        <i class="fab fa-vk"></i>
+                    </div>
+                    <span class="share-social-name">ВКонтакте</span>
+                </div>
+                <div class="share-social-item" data-share="telegram">
+                    <div class="share-social-icon telegram">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <span class="share-social-name">Telegram</span>
+                </div>
+                <div class="share-social-item" data-share="whatsapp">
+                    <div class="share-social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <span class="share-social-name">WhatsApp</span>
+                </div>
+                <div class="share-social-item" data-share="viber">
+                    <div class="share-social-icon viber">
+                        <i class="fab fa-viber"></i>
+                    </div>
+                    <span class="share-social-name">Viber</span>
+                </div>
+                <div class="share-social-item" data-share="copy">
+                    <div class="share-social-icon copy">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <span class="share-social-name">Копировать</span>
+                </div>
+                <div class="share-social-item" data-share="email">
+                    <div class="share-social-icon email">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <span class="share-social-name">Email</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
